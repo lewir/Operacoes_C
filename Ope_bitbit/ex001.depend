@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1774658988 source:/home/user/Documentos/projetosc/ex001/main.c
+	<stdio.h>
+	<stdlib.h>
+
